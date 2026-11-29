@@ -97,6 +97,8 @@ npm install @framers/openquarry
 |---------|-------------|-------|
 | [`openquarry`](https://github.com/framerslab/openquarry) | Open format for notes and courses in Markdown: JSON Schemas, TypeScript types and a validator | [![npm](https://img.shields.io/npm/v/@framers/openquarry)](https://www.npmjs.com/package/@framers/openquarry) · [Website](https://openquarry.dev) |
 
+**OpenQuarry lesson files.** [Quarry School](https://quarry.school), a free course site, publishes its open lessons in the format. You may reuse and change the Markdown files, even in work you sell, under CC BY 4.0 when you give credit. [Get the open lessons on GitHub](https://github.com/manicinc/quarry-school-lessons)
+
 ---
 
 ## 🗄️ Developer Tools
