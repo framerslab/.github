@@ -6,7 +6,7 @@
 
 **Frame** (Framers Lab, Inc.) is the AI infrastructure company building the open-source runtime and platforms that production AI agents run on: **AgentOS**, **Paracosm**, **OpenQuarry**, **Wilds.ai**, and **SafeOS**. Adaptive, open source, local-first, AI-native, and yours.
 
-[Website](https://frame.dev) · [AgentOS](https://agentos.sh) · [Docs](https://docs.agentos.sh) · [Paracosm](https://paracosm.agentos.sh) · [OpenQuarry](https://openquarry.dev) · [Wilds AI](https://wilds.ai) · [npm](https://www.npmjs.com/~framers) · [Twitter](https://twitter.com/framerslab)
+[Website](https://frame.dev) · [AgentOS](https://agentos.sh) · [Docs](https://docs.agentos.sh) · [Paracosm](https://paracosm.agentos.sh) · [OpenQuarry](https://openquarry.dev) · [Quarry School](https://quarry.school) · [Quarry](https://quarry.space) · [Wilds AI](https://wilds.ai) · [npm](https://www.npmjs.com/~framers) · [Twitter](https://twitter.com/framerslab)
 
 </div>
 
@@ -97,7 +97,10 @@ npm install @framers/openquarry
 |---------|-------------|-------|
 | [`openquarry`](https://github.com/framerslab/openquarry) | Open format for notes and courses in Markdown: JSON Schemas, TypeScript types and a validator | [![npm](https://img.shields.io/npm/v/@framers/openquarry)](https://www.npmjs.com/package/@framers/openquarry) · [Website](https://openquarry.dev) |
 
-**OpenQuarry lesson files.** [Quarry School](https://quarry.school), a free course site, publishes its open lessons in the format. You may reuse and change the Markdown files, even in work you sell, under CC BY 4.0 when you give credit. [Get the open lessons on GitHub](https://github.com/manicinc/quarry-school-lessons)
+**Built on OpenQuarry**
+
+- Study free online courses at [Quarry School](https://quarry.school). Each lesson starts in plain words and goes one level deeper at a time. Its open lessons are Markdown files you may reuse and change, even in work you sell, under CC BY 4.0 when you give credit. [Get the open lessons on GitHub](https://github.com/manicinc/quarry-school-lessons)
+- In [Quarry](https://quarry.space), a notes app, your notes organize themselves. AI tags, links and sorts what you write, and the notes are OpenQuarry Markdown files.
 
 ---
 
