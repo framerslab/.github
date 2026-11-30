@@ -77,30 +77,30 @@ Companions that remember. Adventures that adapt. Multiplayer simulation playgrou
 
 ---
 
-## 📐 OpenQuarry · Open Format
+## 📐 OpenQuarry · Quarry School · Quarry
 
 <div align="center">
 
-**An Open Format for Notes and Courses in Plain Markdown**
+**Notes and Courses as Plain Markdown Files**
 
-OpenQuarry is Framers Lab's open format for knowledge bases and courses kept as plain Markdown files with frontmatter. The package ships JSON Schemas for notes, lessons and folder manifests, TypeScript types, and a validator.
+OpenQuarry is Framers Lab's open format for knowledge bases and courses: Markdown files with frontmatter, checked by JSON Schemas, TypeScript types and the `openquarry` command. Quarry School teaches its free courses from OpenQuarry lessons, and Quarry, the notes app, keeps your notes in it.
 
-```bash
-npm install @framers/openquarry
-```
-
-[Website](https://openquarry.dev) · [GitHub](https://github.com/framerslab/openquarry) · [npm](https://www.npmjs.com/package/@framers/openquarry)
+[OpenQuarry](https://openquarry.dev) · [Quarry School](https://quarry.school) · [Open lessons](https://github.com/manicinc/quarry-school-lessons) · [Quarry](https://quarry.space) · [npm](https://www.npmjs.com/package/@framers/openquarry)
 
 </div>
 
-| Package | Description | Links |
+```bash
+npx openquarry init my-course --template course   # start a course in the format
+npx openquarry check                              # check every note and lesson against the schemas
+npm install @framers/openquarry                   # the schemas, types and validator in your own code
+```
+
+| Project | Description | Links |
 |---------|-------------|-------|
-| [`openquarry`](https://github.com/framerslab/openquarry) | Open format for notes and courses in Markdown: JSON Schemas, TypeScript types and a validator | [![npm](https://img.shields.io/npm/v/@framers/openquarry)](https://www.npmjs.com/package/@framers/openquarry) · [Website](https://openquarry.dev) |
-
-**Built on OpenQuarry**
-
-- Study free online courses at [Quarry School](https://quarry.school). Each lesson starts in plain words and goes one level deeper at a time. Its open lessons are Markdown files you may reuse and change, even in work you sell, under CC BY 4.0 when you give credit. [Get the open lessons on GitHub](https://github.com/manicinc/quarry-school-lessons)
-- In [Quarry](https://quarry.space), a notes app, your notes organize themselves. AI tags, links and sorts what you write, and the notes are OpenQuarry Markdown files.
+| [`openquarry`](https://github.com/framerslab/openquarry) | The format: JSON Schemas, TypeScript types, a validator and the `openquarry` command | [![npm](https://img.shields.io/npm/v/@framers/openquarry)](https://www.npmjs.com/package/@framers/openquarry) · [![npm](https://img.shields.io/npm/v/openquarry?label=openquarry)](https://www.npmjs.com/package/openquarry) · [Website](https://openquarry.dev) |
+| [`quarry-school-lessons`](https://github.com/manicinc/quarry-school-lessons) | Quarry School's open lessons in OpenQuarry Markdown under CC BY 4.0: reuse and change them, even in work you sell, when you give credit | [Quarry School](https://quarry.school) |
+| [Quarry School](https://quarry.school) | Free online courses where each lesson starts in plain words and goes one level deeper at a time: Boxing, MMA, College Algebra, Trigonometry, Programming in Python, Computer Science Foundations and Nutrition | [Courses](https://quarry.school/courses/) |
+| [Quarry](https://quarry.space) | A notes app where your notes organize themselves: AI tags, links and sorts what you write, kept as OpenQuarry Markdown | [Website](https://quarry.space) |
 
 ---
 
