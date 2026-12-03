@@ -59,24 +59,6 @@ Spawn autonomous agent swarms from JSON scenario definitions. Emergent tool forg
 
 ---
 
-## 🌍 Wilds AI
-
-<div align="center">
-
-**AI-Native Story Worlds**
-
-Companions that remember. Adventures that adapt. Multiplayer simulation playground where AgentOS agents with cognitive memory and HEXACO personality inhabit Paracosm-compiled worlds. Drop into existing worlds, fork them, or compile new ones in the browser.
-
-[Website](https://wilds.ai)
-
-</div>
-
-| Package | Description | Links |
-|---------|-------------|-------|
-| [`wilds-ai`](https://wilds.ai) | AI-native gaming platform built on AgentOS + Paracosm | [Website](https://wilds.ai) |
-
----
-
 ## 📐 OpenQuarry · Quarry School · Quarry Codex · Quarry
 
 <div align="center">
@@ -136,6 +118,12 @@ npm install @framers/openquarry                   # the schemas, types and valid
 ## 🏢 About Frame
 
 **Frame** (Framers Lab, Inc.) is the AI infrastructure company building the open-source runtime and platforms that production AI agents run on. The flagship is **AgentOS**, an Apache-2.0 TypeScript AI agent runtime with cognitive memory, HEXACO personality, multi-agent orchestration, and 11 LLM providers, scored 85.6% on LongMemEval-S at $0.0090 per correct. AgentOS powers **Wilds.ai**, a live AI-native gaming platform. Everything published here runs the same code that ships to production.
+
+<div align="center">
+
+**See AgentOS in production:** [Play Wilds.ai →](https://wilds.ai), story worlds, companions and games where AgentOS characters remember you.
+
+</div>
 
 **Topics:** AI agents · AI infrastructure · AI agent runtime · cognitive memory · multi-agent orchestration · LLM orchestration · TypeScript · open source · RAG · vector search · voice AI · AI gaming
 
