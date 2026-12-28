@@ -4,9 +4,9 @@
 
 ### AI Infrastructure for Autonomous Agents
 
-**Frame** (Framers Lab, Inc.) is the AI infrastructure company building the open-source runtime and platforms that production AI agents run on: **AgentOS**, **Paracosm**, **OpenQuarry**, **Wilds.ai**, and **SafeOS**. Adaptive, open source, local-first, AI-native, and yours.
+**Frame** (Framers Lab, Inc.) is the AI infrastructure company building the open-source runtime, guardrail specifications, and platforms that production AI agents run on: **AgentOS**, **GUARDS.md**, **Paracosm**, **OpenQuarry**, **Wilds.ai**, and **SafeOS**. Adaptive, open source, local-first, AI-native, and yours.
 
-[Website](https://frame.dev) · [AgentOS](https://agentos.sh) · [Docs](https://docs.agentos.sh) · [Paracosm](https://paracosm.agentos.sh) · [OpenQuarry](https://openquarry.dev) · [Quarry School](https://quarry.school) · [Quarry](https://quarry.space) · [Wilds AI](https://wilds.ai) · [npm](https://www.npmjs.com/~framers) · [Twitter](https://twitter.com/framerslab)
+[Website](https://frame.dev) · [AgentOS](https://agentos.sh) · [GUARDS.md](https://www.guards.md) · [Docs](https://docs.agentos.sh) · [Paracosm](https://paracosm.agentos.sh) · [OpenQuarry](https://openquarry.dev) · [Quarry School](https://quarry.school) · [Quarry](https://quarry.space) · [Wilds AI](https://wilds.ai) · [LinkedIn](https://www.linkedin.com/company/framerslab/) · [npm](https://www.npmjs.com/~framers) · [Twitter](https://twitter.com/framerslab)
 
 </div>
 
@@ -38,6 +38,32 @@ Build AI agents that remember, reason, and forge their own tools. The runtime ca
 | [`agentos-skills-registry`](https://github.com/framerslab/agentos-skills-registry) | Curated skills registry SDK | [![npm](https://img.shields.io/npm/v/@framers/agentos-skills-registry)](https://www.npmjs.com/package/@framers/agentos-skills-registry) |
 | [`agentos-personas`](https://github.com/framerslab/agentos-personas) | Persona registry for GMI personalities | |
 | [`agentos-live-docs`](https://github.com/framerslab/agentos-live-docs) | Live documentation pages | |
+
+---
+
+## 🧱 GUARDS.md
+
+<div align="center">
+
+**Open Markdown Policy Format and Streaming Runtime for AI Agent Guardrails**
+
+Pair `GUARDS.md` with `AGENTS.md` and `llms.txt` to enforce denied file paths and secret/PII redaction outside the model across five runtime boundaries (`input`, `tool_call`, `tool_output`, `stream_output`, and `memory_write`). Includes a 256-character split-chunk streaming redactor across 35 secret and PII formats, PreToolUse hooks for 12 coding agents, a zero-dependency stdio MCP firewall proxy (`mcp-guards`), and 42 language-neutral conformance vectors.
+
+[Specification](https://www.guards.md) · [Normative v1.0 Spec](https://www.guards.md/spec/) · [Live Stream Verifier](https://www.guards.md/#live-diff) · [npm](https://www.npmjs.com/package/guards-md) · [PyPI](https://pypi.org/project/guards-md/)
+
+</div>
+
+```bash
+npm create guards                             # scaffold GUARDS.md on Node.js 18+ (zero dependencies)
+npx guards-md init --hooks                    # install PreToolUse path hooks across 12 coding agents
+npx mcp-guards wrap-config .mcp.json          # wrap stdio MCP servers with GUARDS.md firewall rules
+pip install guards-md                         # install Python 3.9+ stdlib CLI and streaming generator
+```
+
+| Package | Description | Links |
+|---------|-------------|-------|
+| [`guards.md`](https://github.com/framerslab/guards.md) | Specification, JSON Schema, 42 conformance fixtures, Node.js & Python reference implementations, and GitHub Action | [![npm](https://img.shields.io/npm/v/guards-md)](https://www.npmjs.com/package/guards-md) · [![PyPI](https://img.shields.io/pypi/v/guards-md)](https://pypi.org/project/guards-md/) · [Website](https://www.guards.md) |
+| [`mcp-guards`](https://www.npmjs.com/package/mcp-guards) | Zero-dependency stdio MCP JSON-RPC 2.0 firewall proxy and guardrail server | [![npm](https://img.shields.io/npm/v/mcp-guards?label=mcp-guards)](https://www.npmjs.com/package/mcp-guards) |
 
 ---
 
@@ -125,7 +151,7 @@ npm install @framers/openquarry                   # the schemas, types and valid
 
 </div>
 
-**Topics:** AI agents · AI infrastructure · AI agent runtime · cognitive memory · multi-agent orchestration · LLM orchestration · TypeScript · open source · RAG · vector search · voice AI · AI gaming
+**Topics:** AI agents · AI infrastructure · AI agent runtime · AI agent guardrails · GUARDS.md · MCP security · cognitive memory · multi-agent orchestration · LLM orchestration · TypeScript · Python · open source · RAG · vector search · voice AI · AI gaming
 
 ---
 
@@ -134,8 +160,8 @@ npm install @framers/openquarry                   # the schemas, types and valid
 [![Backed by Deepgram for Startups](https://img.shields.io/badge/Backed_by-Deepgram_for_Startups-13EF93?style=flat-square&logo=deepgram&logoColor=black)](https://deepgram.com/startups)
 [![NVIDIA Inception Program](https://img.shields.io/badge/Backed_by-NVIDIA_Inception-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/startups/)
 
-**Built by [Frame](https://frame.dev)** · © 2026 Framers Lab, Inc. · AgentOS is Apache-2.0; other projects under their own LICENSE files
+**Built by [Frame](https://frame.dev)** · © 2026 Framers Lab, Inc. · AgentOS and GUARDS.md are Apache-2.0; other projects under their own LICENSE files
 
-[frame.dev](https://frame.dev) · [@framerslab](https://twitter.com/framerslab) · [github.com/framerslab](https://github.com/framerslab) · [npm](https://www.npmjs.com/~framers)
+[frame.dev](https://frame.dev) · [guards.md](https://www.guards.md) · [LinkedIn](https://www.linkedin.com/company/framerslab/) · [@framerslab](https://twitter.com/framerslab) · [github.com/framerslab](https://github.com/framerslab) · [npm](https://www.npmjs.com/~framers)
 
 </div>
