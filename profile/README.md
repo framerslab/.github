@@ -47,7 +47,7 @@ Build AI agents that remember, reason, and forge their own tools. The runtime ca
 
 **Open Markdown Policy Format and Streaming Runtime for AI Agent Guardrails**
 
-Pair `GUARDS.md` with `AGENTS.md` and `llms.txt` to enforce denied file paths and secret/PII redaction outside the model across five runtime boundaries (`input`, `tool_call`, `tool_output`, `stream_output`, and `memory_write`). Includes a 256-character split-chunk streaming redactor across 35 secret and PII formats, PreToolUse hooks for 12 coding agents, a zero-dependency stdio MCP firewall proxy (`mcp-guards`), and 42 language-neutral conformance vectors.
+Pair `GUARDS.md` with `AGENTS.md` and `llms.txt` to declare denied file paths and secret/PII redaction rules enforced when host application code calls the boundary functions (`guardInput`, `guardToolCall`, `guardToolOutput`, `guardStream`, `guardMemoryWrite`) alongside local coding-agent path hooks, `mcp-guards` stdio proxies, and CI checks (see the [v1.0 specification](https://www.guards.md/spec/)). Includes a 256-character split-chunk streaming redactor across 35 secret and PII formats, PreToolUse hooks for 12 coding agents, a zero-dependency stdio MCP firewall proxy (`mcp-guards`), and 42 language-neutral conformance vectors.
 
 [Specification](https://www.guards.md) · [Normative v1.0 Spec](https://www.guards.md/spec/) · [Live Stream Verifier](https://www.guards.md/#live-diff) · [npm](https://www.npmjs.com/package/guards-md) · [PyPI](https://pypi.org/project/guards-md/)
 
