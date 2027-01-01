@@ -157,9 +157,6 @@ npm install @framers/openquarry                   # the schemas, types and valid
 
 <div align="center">
 
-[![Backed by Deepgram for Startups](https://img.shields.io/badge/Backed_by-Deepgram_for_Startups-13EF93?style=flat-square&logo=deepgram&logoColor=black)](https://deepgram.com/startups)
-[![NVIDIA Inception Program](https://img.shields.io/badge/Backed_by-NVIDIA_Inception-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/startups/)
-
 **Built by [Frame](https://frame.dev)** · © 2026 Framers Lab, Inc. · AgentOS and GUARDS.md are Apache-2.0; other projects under their own LICENSE files
 
 [frame.dev](https://frame.dev) · [guards.md](https://www.guards.md) · [LinkedIn](https://www.linkedin.com/company/framerslab/) · [@framerslab](https://twitter.com/framerslab) · [github.com/framerslab](https://github.com/framerslab) · [npm](https://www.npmjs.com/~framers)
