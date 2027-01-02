@@ -45,25 +45,28 @@ Build AI agents that remember, reason, and forge their own tools. The runtime ca
 
 <div align="center">
 
-**Open Markdown Policy Format and Streaming Runtime for AI Agent Guardrails**
+**Deterministic File, Action, MCP, and Streaming-Secret Guardrails for Coding Agents**
 
-Pair `GUARDS.md` with `AGENTS.md` and `llms.txt` to declare denied file paths and secret/PII redaction rules enforced when host application code calls the boundary functions (`guardInput`, `guardToolCall`, `guardToolOutput`, `guardStream`, `guardMemoryWrite`) alongside local coding-agent path hooks, `mcp-guards` stdio proxies, and CI checks (see the [v1.0 specification](https://www.guards.md/spec/)). Includes a 256-character split-chunk streaming redactor across 35 secret and PII formats, PreToolUse hooks for 12 coding agents, a zero-dependency stdio MCP firewall proxy (`mcp-guards`), and 42 language-neutral conformance vectors.
+One `GUARDS.md` file beside `AGENTS.md` keeps coding agents out of closed paths (such as `.env` and private keys), gates irreversible commands (`publish_package`, `push_code`, `deploy`, `delete_data`, `delete_files`, `spend_money`, `post_public`, `send_email`, `send_message`), and scrubs `37` secret and personal-data formats across MCP tool calls and split SSE stream chunks (`< 1 ms` per chunk).
 
-[Specification](https://www.guards.md) · [Normative v1.0 Spec](https://www.guards.md/spec/) · [Live Stream Verifier](https://www.guards.md/#live-diff) · [npm](https://www.npmjs.com/package/guards-md) · [PyPI](https://pypi.org/project/guards-md/)
+**85-command `.env` benchmark (permission prompts off):** `85/85` printed `.env` with nothing installed · `82/85` in Codex default sandbox · `55/85` past Claude Code deny rules · `11/85` with `GUARDS.md` hook alone · **`0/85` with `GUARDS.md` + `npx guards-md lock`**.
+
+[GitHub Repository](https://github.com/framerslab/guards.md) · [85-Command Benchmark](https://www.guards.md/evals/) · [Browser Editor](https://www.guards.md/editor/) · [Spec](https://www.guards.md/spec/) · [npm](https://www.npmjs.com/package/guards-md) · [PyPI](https://pypi.org/project/guards-md/)
 
 </div>
 
 ```bash
-npm create guards                             # scaffold GUARDS.md on Node.js 18+ (zero dependencies)
-npx guards-md init --hooks                    # install PreToolUse path hooks across 12 coding agents
-npx mcp-guards wrap-config .mcp.json          # wrap stdio MCP servers with GUARDS.md firewall rules
-pip install guards-md                         # install Python 3.9+ stdlib CLI and streaming generator
+npx guards-md init --hooks                    # write GUARDS.md and install pre-tool hooks across detected coding agents
+npx guards-md lock                            # enforce deny_paths in Claude Code and Codex OS sandboxes
+npx guards-md test                            # verify local configuration and isolated synthetic checks
+npx mcp-guards wrap-config .mcp.json          # wrap local stdio MCP servers (< 5 ms per JSON-RPC call)
 ```
 
 | Package | Description | Links |
 |---------|-------------|-------|
-| [`guards.md`](https://github.com/framerslab/guards.md) | Specification, JSON Schema, 42 conformance fixtures, Node.js & Python reference implementations, and GitHub Action | [![npm](https://img.shields.io/npm/v/guards-md)](https://www.npmjs.com/package/guards-md) · [![PyPI](https://img.shields.io/pypi/v/guards-md)](https://pypi.org/project/guards-md/) · [Website](https://www.guards.md) |
-| [`mcp-guards`](https://www.npmjs.com/package/mcp-guards) | Zero-dependency stdio MCP JSON-RPC 2.0 firewall proxy and guardrail server | [![npm](https://img.shields.io/npm/v/mcp-guards?label=mcp-guards)](https://www.npmjs.com/package/mcp-guards) |
+| [`framerslab/guards.md`](https://github.com/framerslab/guards.md) | CLI, coding-agent hooks & OS sandbox lock, 10-language stdlib libraries (228 shared conformance fixtures), and GitHub Action | [![Guarded by GUARDS.md](https://www.guards.md/badge.svg)](https://github.com/framerslab/guards.md) · [![npm](https://img.shields.io/npm/v/guards-md)](https://www.npmjs.com/package/guards-md) · [![PyPI](https://img.shields.io/pypi/v/guards-md)](https://pypi.org/project/guards-md/) |
+| [`mcp-guards`](https://www.npmjs.com/package/mcp-guards) | Zero-dependency stdio MCP JSON-RPC 2.0 proxy and guardrail server | [![npm](https://img.shields.io/npm/v/mcp-guards?label=mcp-guards)](https://www.npmjs.com/package/mcp-guards) |
+| [`guards-sdk`](https://www.npmjs.com/package/guards-sdk) | Zero-dependency TypeScript/JavaScript streaming redaction SDK (`guardStream`, `createGuardedFetch`) | [![npm](https://img.shields.io/npm/v/guards-sdk?label=guards-sdk)](https://www.npmjs.com/package/guards-sdk) |
 
 ---
 
